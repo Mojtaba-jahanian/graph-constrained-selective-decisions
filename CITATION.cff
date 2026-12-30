@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this version of the research materials when using the archived analyses."
+title: "The value and limits of graph constraints for selective decisions in binary transition tables"
+type: dataset
+version: "1.0.0"
+repository-code: "https://github.com/Mojtaba-jahanian/graph-constrained-selective-decisions"
+authors:
+  - family-names: Jahanian
+    given-names: Mojtaba
+  - family-names: Jassim
+    given-names: Hothefa Shaker
+  - family-names: Rahmani
+    given-names: Amir Masoud
+  - family-names: Khan
+    given-names: Shakir
+  - family-names: Darwesh
+    given-names: Aso
+  - family-names: Khoshvaght
+    given-names: Parisa
+  - family-names: Hosseinzadeh
+    given-names: Mehdi
